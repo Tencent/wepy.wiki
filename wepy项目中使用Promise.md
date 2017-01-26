@@ -2,17 +2,17 @@
 
 在1.4.1以后的版本，需要用户手动加入，具体方法如下：
 
-1. 安装polyfill
+* **进入项目根目录，安装polyfill**
 ```bash
 npm install babel-polyfill --save
 ```
 
-2. 在app.wpy中引入polyfill
+* **在app.wpy中引入polyfill**
 ```javascript
 import 'babel-polyfill';
 ```
 
-3. 在app.wpy中使API promise化
+* **在app.wpy中使API promise化**
 ```javascript
 export default class extends wepy.app {
 
