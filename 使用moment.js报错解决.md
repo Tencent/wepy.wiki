@@ -14,7 +14,7 @@ console.log(moment().format());
 
 解决：使用replace插件将`func instanceof Function`替换为`typeof func === 'function'`
 
-在`wepy.config.js`中添加如下配置：
+在`wepy.config.js`中添加如下配置后，后自行下载replace插件并安装：
 
 ```
 module.exports.plugins = {
