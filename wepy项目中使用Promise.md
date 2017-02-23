@@ -4,12 +4,12 @@
 
 * **进入项目根目录，安装polyfill**
 ```bash
-npm install babel-polyfill --save
+npm install promise-polyfill --save
 ```
 
 * **在app.wpy中引入polyfill**
 ```javascript
-import 'babel-polyfill';
+import Promise from 'promise-polyfill'; 
 ```
 
 * **在app.wpy中使API promise化**
