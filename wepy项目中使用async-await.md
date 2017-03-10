@@ -19,6 +19,24 @@ npm install wepy-async-function --save
         }
 ```
 
+
+* **在app.wpy中引入引入runtime包**
+```
+import Promise from 'wepy-async-function'; 
+```
+
+* **在app.wpy中使API promise化**
+```
+export default class extends wepy.app {
+
+    constructor () {
+        super();
+        this.use('promisify');
+    }
+
+}
+```
+
 * **重启编译**
 ```bash
 wepy build --no-cache
