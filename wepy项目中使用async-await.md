@@ -22,7 +22,7 @@ npm install wepy-async-function --save
 
 * **在app.wpy中引入引入runtime包**
 ```
-import Promise from 'wepy-async-function'; 
+import 'wepy-async-function'; 
 ```
 
 * **在app.wpy中使API promise化**
