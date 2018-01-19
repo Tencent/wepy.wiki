@@ -28,3 +28,9 @@ module.exports.plugins.replace = {
 import rx from 'rxjs/Rx';
 console.log(rx);
 ```
+
+### 参考Issue
+
+[#794](https://github.com/Tencent/wepy/issues/794)
+
+[#308](https://github.com/Tencent/wepy/issues/308)
