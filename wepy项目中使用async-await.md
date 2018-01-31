@@ -9,8 +9,7 @@ npm install wepy-async-function --save
 ```javascript
         babel: {
             "presets": [
-                "es2015",
-                "stage-1"
+                "env"
             ],
             "plugins": [
                 "transform-export-extensions",
