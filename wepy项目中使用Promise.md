@@ -4,12 +4,12 @@
 
 * **进入项目根目录，安装polyfill**
 ```bash
-npm install promise-polyfill --save
+npm install wepy-async-function --save
 ```
 
 * **在app.wpy中引入polyfill**
 ```javascript
-import Promise from 'promise-polyfill'; 
+import 'wepy-async-function'; 
 ```
 
 * **在app.wpy中使API promise化**
